@@ -1,0 +1,35 @@
+# Ignorar resultados de testes e logs gerados
+allure-results/
+allure-report/
+results/
+playwright.log
+
+# Ignorar arquivos temporários de build
+__pycache__/
+# --- Robot Framework & Reports ---
+# Ignora relatórios padrão e arquivos de log
+log.html
+report.html
+output.xml
+execution.log
+
+# --- Playwright & Screenshots ---
+# Ignora logs do Playwright e capturas de tela de erro
+playwright-log.txt
+browser/screenshot/
+
+# --- Allure Results ---
+# Ignora os resultados brutos do Allure que são gerados a cada rodada
+allure-results*/
+
+# --- Ambientes Virtuais (Python) ---
+# Ignora a pasta do ambiente virtual (você já tem a .venv, é bom garantir)
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+
+# --- Arquivos Temporários e de Sistema ---
+.DS_Store
+Thumbs.db
